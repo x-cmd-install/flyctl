@@ -14,11 +14,11 @@ x install flyctl
 
 ## Code insight
 
-Total: **188,518** lines of code across **1230** files in the top 5 languages.
+Total: **199,641** lines of code across **1283** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 176,814 | 12,157 | 34,145 | 1146 |
+| Go | 187,937 | 13,004 | 36,715 | 1199 |
 | Graphql | 9,844 | 9 | 1,502 | 2 |
 | Toml | 715 | 48 | 181 | 47 |
 | Dockerfile | 409 | 105 | 171 | 22 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,726 · **Forks**: 346 · **Open issues**: 1,128 · **Contributors**: 255
+- **Stars**: 1,726 · **Forks**: 348 · **Open issues**: 1,129 · **Contributors**: 255
 
 ## Totals (cumulative)
 
-- **Releases**: 1420 · **Merged PRs**: 3922 · **Open PRs**: 52 · **Closed issues**: 1089 · **Open issues**: 39 · **Commits**: 8545
+- **Releases**: 1420 · **Merged PRs**: 3928 · **Open PRs**: 51 · **Closed issues**: 1090 · **Open issues**: 39 · **Commits**: 8551
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 23 | 251 | 40 | 54 | 22 | 276 |
-| last60d | 2026-10-06 | 39 | 308 | 45 | 57 | 24 | 318 |
-| 90d | 2026-09-06 | 52 | 382 | 48 | 68 | 30 | 392 |
-| last180d | 2026-06-08 | 92 | 575 | 52 | 73 | 33 | 591 |
-| 360d | 2025-12-10 | 100 | 761 | 52 | 87 | 39 | 770 |
-| last720d | 2024-12-15 | 100 | 1176 | 52 | 138 | 39 | 1176 |
+| 30d | 2026-11-06 | 22 | 256 | 38 | 54 | 22 | 232 |
+| last60d | 2026-10-07 | 38 | 310 | 44 | 58 | 24 | 317 |
+| 90d | 2026-09-07 | 52 | 384 | 47 | 69 | 30 | 382 |
+| last180d | 2026-06-09 | 92 | 580 | 51 | 74 | 33 | 595 |
+| 360d | 2025-12-11 | 100 | 766 | 51 | 88 | 39 | 773 |
+| last720d | 2024-12-16 | 100 | 1181 | 51 | 138 | 39 | 1182 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:17:35Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:00:19Z._
