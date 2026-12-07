@@ -1,10 +1,31 @@
+- repo: homebrew
+  srcname: flyctl
+  visiblename: flyctl
+  version: 0.5.27
+  origversion: null
+  status: newest
+  summary: Command-line tools for fly.io services
+- repo: chocolatey
+  binname: flyctl
+  visiblename: flyctl
+  version: 0.5.27
+  origversion: null
+  status: newest
+  summary: flyctl – flyctl is a command-line interface for fly.io
+- repo: homebrew
+  srcname: flyctl
+  visiblename: flyctl
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line tools for fly.io services
 - repo: aur
   srcname: flyctl
   binname: flyctl
   visiblename: flyctl
-  version: 0.5.19
-  origversion: 0.5.19-1
-  status: newest
+  version: 0.5.26
+  origversion: 0.5.26-1
+  status: outdated
   summary: Command line tools for fly.io services
   maintainers:
     - ringo@aur
@@ -14,45 +35,23 @@
   srcname: flyctl-bin
   binname: flyctl-bin
   visiblename: flyctl-bin
-  version: 0.5.19
-  origversion: 0.5.19-1
-  status: newest
+  version: 0.5.26
+  origversion: 0.5.26-1
+  status: outdated
   summary: Command line tools for fly.io services
   maintainers:
     - ringo@aur
   licenses:
     - Apache-2.0
-- repo: chocolatey
-  binname: flyctl
-  visiblename: flyctl
-  version: 0.5.13
-  origversion: null
-  status: outdated
-  summary: flyctl – flyctl is a command-line interface for fly.io
-- repo: homebrew
-  srcname: flyctl
-  visiblename: flyctl
-  version: 0.5.19
-  origversion: null
-  status: newest
-  summary: Command-line tools for fly.io services
-- repo: homebrew
-  srcname: flyctl
-  visiblename: flyctl
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line tools for fly.io services
 - repo: macports
   srcname: devel/flyctl
   binname: flyctl
   visiblename: flyctl
-  version: 0.5.18
+  version: 0.5.25
   origversion: null
   status: outdated
   summary: Command line tools for fly.io services
   maintainers:
-    - jamesog@github
     - herbygillot@github
   licenses:
     - Apache-2
@@ -130,6 +129,19 @@
     - schahin@rouhanizadeh.de
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: flyctl
+  visiblename: flyctl
+  version: 0.5.5
+  origversion: null
+  status: outdated
+  summary: Command line tools for fly.io services
+  maintainers:
+    - techknowlogick@gitea.com
+    - r@raghavsood.com
+    - schahin@rouhanizadeh.de
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: flyctl
   visiblename: flyctl
@@ -157,7 +169,7 @@
   subrepo: main
   binname: flyctl
   visiblename: flyctl
-  version: 0.5.19
+  version: 0.5.27
   origversion: null
   status: newest
   licenses:
@@ -166,7 +178,7 @@
   srcname: flyctl
   binname: flyctl
   visiblename: flyctl
-  version: 0.5.19
+  version: 0.5.27
   origversion: null
   status: newest
   summary: Command line tools for fly.io services
