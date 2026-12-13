@@ -14,11 +14,11 @@ x install flyctl
 
 ## 代码洞察
 
-合计: **216,523** 行代码（覆盖前 5 种语言、共 **1363** 个文件）。
+合计: **218,385** 行代码（覆盖前 5 种语言、共 **1371** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 204,677 | 13,523 | 38,465 | 1279 |
+| Go | 206,530 | 13,520 | 38,704 | 1287 |
 | Graphql | 9,857 | 10 | 1,504 | 2 |
 | Toml | 715 | 48 | 181 | 47 |
 | Dockerfile | 429 | 106 | 172 | 22 |
@@ -42,40 +42,40 @@ x install flyctl
 
 ## 发布
 
-- **最新版本**: `v0.5.32` (2026-12-12)
-- **最近提交**: 2026-12-12
+- **最新版本**: `v0.5.33` (2026-12-13)
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 1,729 · **Fork**: 351 · **开放 issue**: 1,210 · **贡献者**: 255
+- **Star**: 1,729 · **Fork**: 351 · **开放 issue**: 1,223 · **贡献者**: 258
 
 ## 累计统计
 
-- **发布数**: 1425 · **已合并 PR**: 4055 · **开放 PR**: 70 · **已关闭 issue**: 1169 · **开放 issue**: 41 · **提交数**: 8678
+- **发布数**: 1426 · **已合并 PR**: 4073 · **开放 PR**: 51 · **已关闭 issue**: 1195 · **开放 issue**: 28 · **提交数**: 8696
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 24 | 346 | 54 | 129 | 20 | 359 |
-| last60d | 2026-10-13 | 40 | 435 | 63 | 137 | 26 | 444 |
-| 90d | 2026-09-13 | 54 | 500 | 65 | 148 | 31 | 509 |
-| last180d | 2026-06-15 | 96 | 706 | 70 | 153 | 35 | 722 |
-| 360d | 2025-12-17 | 100 | 890 | 70 | 165 | 41 | 900 |
-| last720d | 2024-12-22 | 100 | 1298 | 70 | 216 | 41 | 1300 |
+| 30d | 2026-11-13 | 23 | 359 | 39 | 143 | 18 | 344 |
+| last60d | 2026-10-14 | 40 | 452 | 45 | 154 | 22 | 457 |
+| 90d | 2026-09-14 | 55 | 518 | 47 | 167 | 25 | 524 |
+| last180d | 2026-06-16 | 97 | 723 | 51 | 173 | 28 | 738 |
+| 360d | 2025-12-18 | 100 | 908 | 51 | 191 | 28 | 911 |
+| last720d | 2024-12-23 | 100 | 1314 | 51 | 242 | 28 | 1318 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [flyctl_0.5.32_checksums.txt](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_checksums.txt) | 595 B | `other` |
-| [flyctl_0.5.32_Linux_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Linux_arm64.tar.gz) | 48.5 MiB | `native/linux/arm64` |
-| [flyctl_0.5.32_Linux_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Linux_x86_64.tar.gz) | 52.7 MiB | `native/linux/x64` |
-| [flyctl_0.5.32_macOS_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_macOS_arm64.tar.gz) | 51.5 MiB | `native/darwin/arm64` |
-| [flyctl_0.5.32_macOS_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_macOS_x86_64.tar.gz) | 54.6 MiB | `native/darwin/x64` |
-| [flyctl_0.5.32_Windows_arm64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Windows_arm64.zip) | 48.5 MiB | `native/win/arm64` |
-| [flyctl_0.5.32_Windows_x86_64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Windows_x86_64.zip) | 53.3 MiB | `native/win/x64` |
+| [flyctl_0.5.33_checksums.txt](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_checksums.txt) | 595 B | `other` |
+| [flyctl_0.5.33_Linux_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Linux_arm64.tar.gz) | 48.6 MiB | `native/linux/arm64` |
+| [flyctl_0.5.33_Linux_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Linux_x86_64.tar.gz) | 52.9 MiB | `native/linux/x64` |
+| [flyctl_0.5.33_macOS_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_macOS_arm64.tar.gz) | 51.6 MiB | `native/darwin/arm64` |
+| [flyctl_0.5.33_macOS_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_macOS_x86_64.tar.gz) | 54.8 MiB | `native/darwin/x64` |
+| [flyctl_0.5.33_Windows_arm64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Windows_arm64.zip) | 48.7 MiB | `native/win/arm64` |
+| [flyctl_0.5.33_Windows_x86_64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Windows_x86_64.zip) | 53.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ flyctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T15:15:45Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:25:00Z._
