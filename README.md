@@ -14,11 +14,11 @@ x install flyctl
 
 ## Code insight
 
-Total: **250,462** lines of code across **1506** files in the top 5 languages.
+Total: **250,929** lines of code across **1506** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 238,335 | 15,498 | 41,980 | 1420 |
+| Go | 238,765 | 15,512 | 42,001 | 1420 |
 | Graphql | 9,875 | 10 | 1,508 | 2 |
 | Toml | 724 | 48 | 182 | 48 |
 | Dockerfile | 429 | 107 | 172 | 22 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,731 · **Forks**: 352 · **Open issues**: 1,288 · **Contributors**: 264
+- **Stars**: 1,731 · **Forks**: 353 · **Open issues**: 1,291 · **Contributors**: 264
 
 ## Totals (cumulative)
 
-- **Releases**: 1431 · **Merged PRs**: 4268 · **Open PRs**: 18 · **Closed issues**: 1281 · **Open issues**: 7 · **Commits**: 8891
+- **Releases**: 1431 · **Merged PRs**: 4272 · **Open PRs**: 18 · **Closed issues**: 1285 · **Open issues**: 6 · **Commits**: 8895
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 24 | 495 | 16 | 214 | 4 | 489 |
-| last60d | 2026-10-21 | 42 | 640 | 18 | 234 | 5 | 643 |
-| 90d | 2026-09-21 | 58 | 705 | 18 | 248 | 7 | 688 |
-| last180d | 2026-06-23 | 100 | 915 | 18 | 259 | 7 | 930 |
-| 360d | 2025-12-25 | 100 | 1096 | 18 | 276 | 7 | 1105 |
-| last720d | 2024-12-30 | 100 | 1504 | 18 | 328 | 7 | 1509 |
+| 30d | 2026-11-21 | 24 | 496 | 16 | 218 | 3 | 493 |
+| last60d | 2026-10-22 | 42 | 643 | 18 | 238 | 4 | 647 |
+| 90d | 2026-09-22 | 57 | 697 | 18 | 252 | 6 | 692 |
+| last180d | 2026-06-24 | 100 | 919 | 18 | 263 | 6 | 934 |
+| 360d | 2025-12-26 | 100 | 1100 | 18 | 280 | 6 | 1109 |
+| last720d | 2024-12-31 | 100 | 1508 | 18 | 331 | 6 | 1512 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:19:51Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:00:21Z._
