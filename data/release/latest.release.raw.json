@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 595,
       "digest": "sha256:14632f809ea9ba053ca3fca438c7356e1f0e90e07819df5ed93585abd0dc2e92",
-      "download_count": 1144,
+      "download_count": 5254,
       "created_at": "2026-12-18T01:31:34Z",
       "updated_at": "2026-12-18T01:31:34Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 50656959,
       "digest": "sha256:4cc1a32741acc4cb566857b9d7edb2c852040fd969a3d12119b67bdde9de74c4",
-      "download_count": 1504,
+      "download_count": 2148,
       "created_at": "2026-12-18T01:31:29Z",
       "updated_at": "2026-12-18T01:31:33Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_Linux_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 55098220,
       "digest": "sha256:14803c114f6fa127b84040e674bb59c59a0b02a6c4b028de522a6a7530ed3940",
-      "download_count": 78420,
+      "download_count": 114004,
       "created_at": "2026-12-18T01:31:29Z",
       "updated_at": "2026-12-18T01:31:33Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_Linux_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 53753856,
       "digest": "sha256:52f08b87e008aba3f8fc2a7ee5487d0f0b76d21e1bc23ce6b2b7528c2ff9ded0",
-      "download_count": 1562,
+      "download_count": 2060,
       "created_at": "2026-12-18T01:31:29Z",
       "updated_at": "2026-12-18T01:31:33Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_macOS_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 57027283,
       "digest": "sha256:41e097d4acd9ef24a419d2c4d6f1fb5c7099483d94ed14debefab5507fd895a4",
-      "download_count": 207,
+      "download_count": 271,
       "created_at": "2026-12-18T01:31:29Z",
       "updated_at": "2026-12-18T01:31:33Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_macOS_x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 50707019,
       "digest": "sha256:c1c6a1f9383939bb5b69c99e2d3908fc308981bcb9131a0b87416eb10d7f196f",
-      "download_count": 130,
+      "download_count": 160,
       "created_at": "2026-12-18T01:31:33Z",
       "updated_at": "2026-12-18T01:31:36Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_Windows_arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 55687943,
       "digest": "sha256:4a66efa3f7a264078dcc8d1a50f86b327f08ef8138c64cffd2d49fac51364d68",
-      "download_count": 1959,
+      "download_count": 2838,
       "created_at": "2026-12-18T01:31:34Z",
       "updated_at": "2026-12-18T01:31:36Z",
       "browser_download_url": "https://github.com/superfly/flyctl/releases/download/v0.5.38/flyctl_0.5.38_Windows_x86_64.zip"
