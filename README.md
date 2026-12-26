@@ -14,11 +14,11 @@ x install flyctl
 
 ## Code insight
 
-Total: **256,700** lines of code across **1521** files in the top 5 languages.
+Total: **257,595** lines of code across **1525** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 244,524 | 15,744 | 42,430 | 1435 |
+| Go | 245,419 | 15,763 | 42,476 | 1439 |
 | Graphql | 9,875 | 10 | 1,508 | 2 |
 | Toml | 724 | 48 | 182 | 48 |
 | Dockerfile | 441 | 107 | 172 | 22 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.42` (2026-12-24)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,733 · **Forks**: 357 · **Open issues**: 1,326 · **Contributors**: 267
+- **Stars**: 1,733 · **Forks**: 357 · **Open issues**: 1,328 · **Contributors**: 267
 
 ## Totals (cumulative)
 
-- **Releases**: 1435 · **Merged PRs**: 4325 · **Open PRs**: 25 · **Closed issues**: 1320 · **Open issues**: 6 · **Commits**: 8948
+- **Releases**: 1435 · **Merged PRs**: 4332 · **Open PRs**: 26 · **Closed issues**: 1323 · **Open issues**: 5 · **Commits**: 8955
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 25 | 513 | 23 | 246 | 5 | 546 |
-| last60d | 2026-10-26 | 44 | 689 | 25 | 272 | 5 | 700 |
-| 90d | 2026-09-26 | 58 | 740 | 25 | 286 | 6 | 745 |
-| last180d | 2026-06-28 | 100 | 969 | 25 | 296 | 6 | 987 |
-| 360d | 2025-12-30 | 100 | 1153 | 25 | 315 | 6 | 1162 |
-| last720d | 2025-01-04 | 100 | 1559 | 25 | 365 | 6 | 1564 |
+| 30d | 2026-11-26 | 24 | 517 | 24 | 247 | 4 | 553 |
+| last60d | 2026-10-27 | 43 | 696 | 26 | 274 | 4 | 707 |
+| 90d | 2026-09-27 | 58 | 747 | 26 | 289 | 5 | 752 |
+| last180d | 2026-06-29 | 100 | 974 | 26 | 299 | 5 | 994 |
+| 360d | 2025-12-31 | 100 | 1160 | 26 | 318 | 5 | 1169 |
+| last720d | 2025-01-05 | 100 | 1565 | 26 | 367 | 5 | 1570 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:29:45Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:16:16Z._
