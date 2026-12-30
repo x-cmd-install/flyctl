@@ -14,11 +14,11 @@ x install flyctl
 
 ## Code insight
 
-Total: **261,472** lines of code across **1540** files in the top 5 languages.
+Total: **263,586** lines of code across **1547** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 249,286 | 15,936 | 42,818 | 1454 |
+| Go | 251,400 | 15,968 | 42,930 | 1461 |
 | Graphql | 9,885 | 12 | 1,509 | 2 |
 | Toml | 724 | 48 | 182 | 48 |
 | Dockerfile | 441 | 107 | 172 | 22 |
@@ -42,40 +42,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.5.43` (2026-12-28)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.5.44` (2026-12-29)
+- **Last commit**: 2026-12-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,736 · **Forks**: 359 · **Open issues**: 1,339 · **Contributors**: 269
+- **Stars**: 1,736 · **Forks**: 358 · **Open issues**: 1,356 · **Contributors**: 268
 
 ## Totals (cumulative)
 
-- **Releases**: 1436 · **Merged PRs**: 4355 · **Open PRs**: 24 · **Closed issues**: 1337 · **Open issues**: 2 · **Commits**: 8978
+- **Releases**: 1437 · **Merged PRs**: 4373 · **Open PRs**: 25 · **Closed issues**: 1353 · **Open issues**: 3 · **Commits**: 8997
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 24 | 528 | 22 | 250 | 1 | 461 |
-| last60d | 2026-10-30 | 42 | 706 | 24 | 287 | 1 | 715 |
-| 90d | 2026-09-30 | 57 | 752 | 24 | 294 | 2 | 760 |
-| last180d | 2026-07-02 | 100 | 984 | 24 | 312 | 2 | 978 |
-| 360d | 2026-01-03 | 100 | 1183 | 24 | 332 | 2 | 1191 |
-| last720d | 2025-01-08 | 100 | 1583 | 24 | 379 | 2 | 1583 |
+| 30d | 2026-11-30 | 25 | 532 | 23 | 263 | 3 | 479 |
+| last60d | 2026-10-31 | 43 | 724 | 25 | 302 | 3 | 733 |
+| 90d | 2026-10-01 | 57 | 770 | 25 | 310 | 3 | 778 |
+| last180d | 2026-07-03 | 100 | 999 | 25 | 328 | 3 | 996 |
+| 360d | 2026-01-04 | 100 | 1201 | 25 | 348 | 3 | 1209 |
+| last720d | 2025-01-09 | 100 | 1601 | 25 | 395 | 3 | 1600 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [flyctl_0.5.43_checksums.txt](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_checksums.txt) | 595 B | `other` |
-| [flyctl_0.5.43_Linux_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_Linux_arm64.tar.gz) | 47.9 MiB | `native/linux/arm64` |
-| [flyctl_0.5.43_Linux_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_Linux_x86_64.tar.gz) | 52.0 MiB | `native/linux/x64` |
-| [flyctl_0.5.43_macOS_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_macOS_arm64.tar.gz) | 50.7 MiB | `native/darwin/arm64` |
-| [flyctl_0.5.43_macOS_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_macOS_x86_64.tar.gz) | 53.7 MiB | `native/darwin/x64` |
-| [flyctl_0.5.43_Windows_arm64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_Windows_arm64.zip) | 48.0 MiB | `native/win/arm64` |
-| [flyctl_0.5.43_Windows_x86_64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.43/flyctl_0.5.43_Windows_x86_64.zip) | 52.7 MiB | `native/win/x64` |
+| [flyctl_0.5.44_checksums.txt](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_checksums.txt) | 595 B | `other` |
+| [flyctl_0.5.44_Linux_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_Linux_arm64.tar.gz) | 47.9 MiB | `native/linux/arm64` |
+| [flyctl_0.5.44_Linux_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_Linux_x86_64.tar.gz) | 52.1 MiB | `native/linux/x64` |
+| [flyctl_0.5.44_macOS_arm64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_macOS_arm64.tar.gz) | 50.7 MiB | `native/darwin/arm64` |
+| [flyctl_0.5.44_macOS_x86_64.tar.gz](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_macOS_x86_64.tar.gz) | 53.8 MiB | `native/darwin/x64` |
+| [flyctl_0.5.44_Windows_arm64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_Windows_arm64.zip) | 48.0 MiB | `native/win/arm64` |
+| [flyctl_0.5.44_Windows_x86_64.zip](https://github.com/superfly/flyctl/releases/download/v0.5.44/flyctl_0.5.44_Windows_x86_64.zip) | 52.7 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for flyctl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:26:40Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:51:52Z._
