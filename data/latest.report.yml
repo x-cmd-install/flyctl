@@ -2,15 +2,15 @@ about:
   description: "Fly CLI - Ship any app or agent to Fly.io in minutes."
   license: Apache-2.0
   homepage: https://fly.io/
-  head: 09c8a66
+  head: db3c48d
   archived: false
   latestVersion: "v0.5.46"
   latestRelease: "v0.5.46"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:16:33Z
+  collectedAt: 2027-01-02T06:48:29Z
 timeline:
   created: 2019-07-26
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-31
   lastRelease: 2026-12-31
   lastPrerelease: 
@@ -20,10 +20,10 @@ popularity:
   fork: 360
   release: 1439
   contributor: 271
-  pullRequest: 5183
-  issue: 1384
+  pullRequest: 5211
+  issue: 1393
 language:
-  Go: 9905333
+  Go: 10041877
   Shell: 24383
   Dockerfile: 17830
   Python: 10838
@@ -34,72 +34,72 @@ language:
   JavaScript: 377
   Nix: 357
   HTML: 129
-totalBytes: 9966241
+totalBytes: 10102785
 recent:
   last30d:
-    since: 2026-12-02
-    release: 24
-    mergedPR: 546
-    openPR: 20
-    closedIssue: 281
+    since: 2026-12-03
+    release: 22
+    mergedPR: 544
+    openPR: 24
+    closedIssue: 278
     openIssue: 1
-    commit: 531
+    commit: 554
   last60d:
-    since: 2026-11-02
-    release: 45
-    mergedPR: 767
-    openPR: 22
-    closedIssue: 332
+    since: 2026-11-03
+    release: 44
+    mergedPR: 785
+    openPR: 27
+    closedIssue: 341
     openIssue: 1
-    commit: 785
+    commit: 808
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 59
-    mergedPR: 822
-    openPR: 22
-    closedIssue: 339
+    mergedPR: 845
+    openPR: 27
+    closedIssue: 347
     openIssue: 1
-    commit: 830
+    commit: 853
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
-    mergedPR: 1051
-    openPR: 22
-    closedIssue: 358
+    mergedPR: 1065
+    openPR: 27
+    closedIssue: 367
     openIssue: 1
-    commit: 1048
+    commit: 1071
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1252
-    openPR: 22
-    closedIssue: 377
+    mergedPR: 1275
+    openPR: 27
+    closedIssue: 385
     openIssue: 1
-    commit: 1261
+    commit: 1284
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 1651
-    openPR: 22
-    closedIssue: 425
+    mergedPR: 1674
+    openPR: 27
+    closedIssue: 434
     openIssue: 1
-    commit: 1649
+    commit: 1672
 total:
   release: 1439
-  mergedPR: 4425
-  openPR: 22
-  closedIssue: 1383
+  mergedPR: 4448
+  openPR: 27
+  closedIssue: 1392
   openIssue: 1
-  commit: 9048
+  commit: 9071
 ---
 path: /home/runner/.x-repo/github.com/superfly/flyctl
-collectedAt: 2027-01-01T07:16:40Z
+collectedAt: 2027-01-02T06:48:36Z
 loc:
   Go:
-    code: 256531
-    comments: 16295
-    blanks: 43414
-    files: 1475
+    code: 259701
+    comments: 16487
+    blanks: 43706
+    files: 1486
   Graphql:
     code: 9885
     comments: 12
@@ -196,10 +196,10 @@ loc:
     blanks: 8
     files: 2
 total:
-  code: 268759
-  comments: 17338
-  blanks: 45801
-  files: 1602
+  code: 271929
+  comments: 17530
+  blanks: 46093
+  files: 1613
 ---
 date: "2026-11-02"
 repo:
@@ -302,4 +302,4 @@ checks:
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
 ---
-{"id":505746540,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOC91rVM4eJRRs","tag_name":"v0.5.46","target_commitish":"master","name":"v0.5.46","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T18:31:03Z","updated_at":"2026-12-31T19:15:31Z","published_at":"2026-12-31T19:15:31Z","assets":[{"id":979778202,"node_id":"RA_kwDOC91rVM46Zjqa","name":"flyctl_0.5.46_checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":595,"digest":"sha256:78c05ad9e32814c8a84e1d8c9619cbd7e206143a12913581fae231cd25ec5825","download_count":2944,"created_at":"2026-12-31T19:15:18Z","updated_at":"2026-12-31T19:15:19Z"},{"id":979777910,"node_id":"RA_kwDOC91rVM46Zjl2","name":"flyctl_0.5.46_Linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":50388878,"digest":"sha256:831869ee78617e03d21ca4996f494aaf6c6271d3a9c85098f2e74a90b31c8241","download_count":358,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:17Z"},{"id":979777909,"node_id":"RA_kwDOC91rVM46Zjl1","name":"flyctl_0.5.46_Linux_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":54781505,"digest":"sha256:9529fcc05a0538c3020273945435e963c912160e62e1cff485be68d4b44a074f","download_count":18007,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:17Z"},{"id":979777917,"node_id":"RA_kwDOC91rVM46Zjl9","name":"flyctl_0.5.46_macOS_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":53353836,"digest":"sha256:8ea7fa3c596fc187f6422ead1035c315bb411ea28584a5fb99acbcef85f0db55","download_count":406,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:29Z"},{"id":979777908,"node_id":"RA_kwDOC91rVM46Zjl0","name":"flyctl_0.5.46_macOS_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":56612000,"digest":"sha256:2ae00f43749fceee67a2dd79c1afd555d8b42c28d73f541c9611f1dfe9e783b5","download_count":53,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:18Z"},{"id":979778125,"node_id":"RA_kwDOC91rVM46ZjpN","name":"flyctl_0.5.46_Windows_arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":50533759,"digest":"sha256:8b0d6209f2c4283e5cea384cd717b918cbe68d4226f4ae2e332eb9e73b85cc64","download_count":44,"created_at":"2026-12-31T19:15:17Z","updated_at":"2026-12-31T19:15:20Z"},{"id":979778145,"node_id":"RA_kwDOC91rVM46Zjph","name":"flyctl_0.5.46_Windows_x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":55476966,"digest":"sha256:2e69e6f32f1c7ffe5ceedcf6ba04e674e50f1cfa72c78e1cc8819bf184836e12","download_count":363,"created_at":"2026-12-31T19:15:17Z","updated_at":"2026-12-31T19:15:31Z"}],"body":"## Changelog\n* 975b402e0df723a482a2df671c402c37ccf8b395 Don't export declined client-side registry token calls as failed spans (#6584)\n* 2f8ce5725d0aead2e5ed03d25a3d68f93219a809 chore(deps): bump puma from 7.2.1 to 7.2.3 in /test/preflight/fixtures/example-buildpack (#6582)\n* 447d8f2633047797cb99d93e25c97998041e9b0f Keep Machine settings when fly config save rebuilds fly.toml (#6580)\n* dfdcd29fb31f5498be11bb1beb448d253ea1a98a Read numeric HTTP service check durations as milliseconds (#6583)\n* ac0ebf1e985a6e67c6f1f281eb9c9e080526667f Retry a timed-out Windows deploy lookup once (#6579)\n* f8fb76ac26cc08c9045326dcc424e14004c745df Give a release Machine up to 30 more seconds to finish preparing (#6573)\n* 4f61e8d4b922e5fd29ed1f3da5cfd4fd3f6db957 Let fly config save write a new --config file (#6574)\n* 115a9d238a154cd5aeff4b0b40d61561beaf2320 Don't export a trace for every registry credential lookup in a build (#6563)\n* 955c92f1c4db041e80d5a4b245676efae3035c66 Keep the last good feature flags on HTTP errors (#6571)\n* 4f1e5908b6e0008ccc24bf192991f439618dd6c8 Accept health checks of uncordoned greens during bluegreen deploys (#6567)\n* 507dfc3717aadaafab396e4b223566fc2f7e3233 Fetch feature flags once at startup, not twice (#6562)\n* 3e18fc456b0cb126c9ea9b14f6551f2218cfba2b Stop retrying a deploy's lease release once the lease is gone (#6560)\n* aa6c853c10f1f8b0a6d614bf2b28dc150a14d17a Don't report release command log streams that time out connecting (#6559)\n* dd166a18b093686de6ad5b5ba5a74cb6c360afde Trace waiting for a remote builder once, not on every ping (#6561)\n* d3dd276a5ad3274eb66d7abd5cb958b1b3ae6dc7 Keep Depot worker TLS credentials in memory (#6569)\n* ad64e0dbe4d80e2ad9f36188829d5e11653df717 Don't trace Depot readiness probes as errors while a worker starts (#6558)\n* b7af02fb5423f711c7e6706a7be178fc88df4a76 Don't trace a stopped or missing remote builder as an error (#6557)\n* 071e77517937c0ae7131b95c3ab0cb80081e3cc2 Account for clock skew when renewing a new Machine's lease (#6548)\n\n"}
+{"id":505746540,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOC91rVM4eJRRs","tag_name":"v0.5.46","target_commitish":"master","name":"v0.5.46","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T18:31:03Z","updated_at":"2026-12-31T19:15:31Z","published_at":"2026-12-31T19:15:31Z","assets":[{"id":979778202,"node_id":"RA_kwDOC91rVM46Zjqa","name":"flyctl_0.5.46_checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":595,"digest":"sha256:78c05ad9e32814c8a84e1d8c9619cbd7e206143a12913581fae231cd25ec5825","download_count":9212,"created_at":"2026-12-31T19:15:18Z","updated_at":"2026-12-31T19:15:19Z"},{"id":979777910,"node_id":"RA_kwDOC91rVM46Zjl2","name":"flyctl_0.5.46_Linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":50388878,"digest":"sha256:831869ee78617e03d21ca4996f494aaf6c6271d3a9c85098f2e74a90b31c8241","download_count":932,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:17Z"},{"id":979777909,"node_id":"RA_kwDOC91rVM46Zjl1","name":"flyctl_0.5.46_Linux_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":54781505,"digest":"sha256:9529fcc05a0538c3020273945435e963c912160e62e1cff485be68d4b44a074f","download_count":55298,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:17Z"},{"id":979777917,"node_id":"RA_kwDOC91rVM46Zjl9","name":"flyctl_0.5.46_macOS_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":53353836,"digest":"sha256:8ea7fa3c596fc187f6422ead1035c315bb411ea28584a5fb99acbcef85f0db55","download_count":1040,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:29Z"},{"id":979777908,"node_id":"RA_kwDOC91rVM46Zjl0","name":"flyctl_0.5.46_macOS_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":56612000,"digest":"sha256:2ae00f43749fceee67a2dd79c1afd555d8b42c28d73f541c9611f1dfe9e783b5","download_count":158,"created_at":"2026-12-31T19:15:13Z","updated_at":"2026-12-31T19:15:18Z"},{"id":979778125,"node_id":"RA_kwDOC91rVM46ZjpN","name":"flyctl_0.5.46_Windows_arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":50533759,"digest":"sha256:8b0d6209f2c4283e5cea384cd717b918cbe68d4226f4ae2e332eb9e73b85cc64","download_count":53,"created_at":"2026-12-31T19:15:17Z","updated_at":"2026-12-31T19:15:20Z"},{"id":979778145,"node_id":"RA_kwDOC91rVM46Zjph","name":"flyctl_0.5.46_Windows_x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":55476966,"digest":"sha256:2e69e6f32f1c7ffe5ceedcf6ba04e674e50f1cfa72c78e1cc8819bf184836e12","download_count":1229,"created_at":"2026-12-31T19:15:17Z","updated_at":"2026-12-31T19:15:31Z"}],"body":"## Changelog\n* 975b402e0df723a482a2df671c402c37ccf8b395 Don't export declined client-side registry token calls as failed spans (#6584)\n* 2f8ce5725d0aead2e5ed03d25a3d68f93219a809 chore(deps): bump puma from 7.2.1 to 7.2.3 in /test/preflight/fixtures/example-buildpack (#6582)\n* 447d8f2633047797cb99d93e25c97998041e9b0f Keep Machine settings when fly config save rebuilds fly.toml (#6580)\n* dfdcd29fb31f5498be11bb1beb448d253ea1a98a Read numeric HTTP service check durations as milliseconds (#6583)\n* ac0ebf1e985a6e67c6f1f281eb9c9e080526667f Retry a timed-out Windows deploy lookup once (#6579)\n* f8fb76ac26cc08c9045326dcc424e14004c745df Give a release Machine up to 30 more seconds to finish preparing (#6573)\n* 4f61e8d4b922e5fd29ed1f3da5cfd4fd3f6db957 Let fly config save write a new --config file (#6574)\n* 115a9d238a154cd5aeff4b0b40d61561beaf2320 Don't export a trace for every registry credential lookup in a build (#6563)\n* 955c92f1c4db041e80d5a4b245676efae3035c66 Keep the last good feature flags on HTTP errors (#6571)\n* 4f1e5908b6e0008ccc24bf192991f439618dd6c8 Accept health checks of uncordoned greens during bluegreen deploys (#6567)\n* 507dfc3717aadaafab396e4b223566fc2f7e3233 Fetch feature flags once at startup, not twice (#6562)\n* 3e18fc456b0cb126c9ea9b14f6551f2218cfba2b Stop retrying a deploy's lease release once the lease is gone (#6560)\n* aa6c853c10f1f8b0a6d614bf2b28dc150a14d17a Don't report release command log streams that time out connecting (#6559)\n* dd166a18b093686de6ad5b5ba5a74cb6c360afde Trace waiting for a remote builder once, not on every ping (#6561)\n* d3dd276a5ad3274eb66d7abd5cb958b1b3ae6dc7 Keep Depot worker TLS credentials in memory (#6569)\n* ad64e0dbe4d80e2ad9f36188829d5e11653df717 Don't trace Depot readiness probes as errors while a worker starts (#6558)\n* b7af02fb5423f711c7e6706a7be178fc88df4a76 Don't trace a stopped or missing remote builder as an error (#6557)\n* 071e77517937c0ae7131b95c3ab0cb80081e3cc2 Account for clock skew when renewing a new Machine's lease (#6548)\n\n"}
